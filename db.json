@@ -1,0 +1,19 @@
+{
+ "perfil": {
+    "nome": "Matheus",
+    "idade": 17
+ },"endereço": {
+    "rua": "Rua pra farmar aura",
+    "bairro": "Bairro saBOR aura",
+    "cep": "67676-767",
+    "uf": "PR"
+ }, "escolaridade": {
+    "curso": "Ensino médio",
+    "ano": 3,
+    "escola": "Otalipio",
+    "conclusão": "2026"
+ }
+ 
+
+
+}
